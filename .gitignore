@@ -1,0 +1,13 @@
+config/config.yaml
+data/devices.json
+data/acks.json
+data/cache/
+maps/
+tmp/
+debug/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/

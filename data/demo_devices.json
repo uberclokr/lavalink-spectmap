@@ -1,0 +1,4734 @@
+[
+ {
+  "identification": {
+   "id": "demo-ap1-jsp-rvw",
+   "name": "AP1.JSP.RVW",
+   "hostname": "AP1.JSP.RVW",
+   "model": "LAP-GPS",
+   "modelName": "LiteAP GPS",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "AP1.JSP.RVW",
+   "site": {
+    "id": "demo-site-jasper-butte",
+    "name": "Jasper Butte",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "ap-ptmp",
+   "frequency": 5680,
+   "channelWidth": 40,
+   "transmitPower": 24,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 17,
+    "id": "1",
+    "name": "17"
+   },
+   "stationsCount": 6,
+   "signal": -58
+  },
+  "location": {
+   "latitude": 39.545,
+   "longitude": -117.06,
+   "altitude": 18,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.JSP.RVW",
+   "apDevice": null,
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": "{\"azimuth\": 10}",
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-cedar-house",
+   "name": "Cedar-House",
+   "hostname": "Cedar-House",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Cedar-House",
+   "site": {
+    "id": "demo-client-cedar-house",
+    "name": "Cedar-House",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5680,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -62
+  },
+  "location": {
+   "latitude": 39.560729,
+   "longitude": -117.047292,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap1-jsp-rvw",
+    "name": "AP1.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-aspen-homestead",
+   "name": "Aspen-Homestead",
+   "hostname": "Aspen-Homestead",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Aspen-Homestead",
+   "site": {
+    "id": "demo-client-aspen-homestead",
+    "name": "Aspen-Homestead",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5680,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -58
+  },
+  "location": {
+   "latitude": 39.565088,
+   "longitude": -117.039131,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap1-jsp-rvw",
+    "name": "AP1.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-marble-farm",
+   "name": "Marble-Farm",
+   "hostname": "Marble-Farm",
+   "model": "LBE-5AC-Gen2",
+   "modelName": "LiteBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Marble-Farm",
+   "site": {
+    "id": "demo-client-marble-farm",
+    "name": "Marble-Farm",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5680,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 23,
+    "id": "1",
+    "name": "LBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -68
+  },
+  "location": {
+   "latitude": 39.575951,
+   "longitude": -117.076606,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap1-jsp-rvw",
+    "name": "AP1.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-cedar-ranch",
+   "name": "Cedar-Ranch",
+   "hostname": "Cedar-Ranch",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Cedar-Ranch",
+   "site": {
+    "id": "demo-client-cedar-ranch",
+    "name": "Cedar-Ranch",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5680,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -57
+  },
+  "location": {
+   "latitude": 39.569207,
+   "longitude": -117.041212,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap1-jsp-rvw",
+    "name": "AP1.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-aspen-cabin",
+   "name": "Aspen-Cabin",
+   "hostname": "Aspen-Cabin",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Aspen-Cabin",
+   "site": {
+    "id": "demo-client-aspen-cabin",
+    "name": "Aspen-Cabin",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5680,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -55
+  },
+  "location": {
+   "latitude": 39.562742,
+   "longitude": -117.068263,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap1-jsp-rvw",
+    "name": "AP1.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-copper-cabin",
+   "name": "Copper-Cabin",
+   "hostname": "Copper-Cabin",
+   "model": "LBE-5AC-Gen2",
+   "modelName": "LiteBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Copper-Cabin",
+   "site": {
+    "id": "demo-client-copper-cabin",
+    "name": "Copper-Cabin",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5680,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 23,
+    "id": "1",
+    "name": "LBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -68
+  },
+  "location": {
+   "latitude": 39.577132,
+   "longitude": -117.060245,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap1-jsp-rvw",
+    "name": "AP1.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-ap2-jsp-rvw",
+   "name": "AP2.JSP.RVW",
+   "hostname": "AP2.JSP.RVW",
+   "model": "LAP-GPS",
+   "modelName": "LiteAP GPS",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "AP2.JSP.RVW",
+   "site": {
+    "id": "demo-site-jasper-butte",
+    "name": "Jasper Butte",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "ap-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 24,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 17,
+    "id": "1",
+    "name": "17"
+   },
+   "stationsCount": 5,
+   "signal": -62
+  },
+  "location": {
+   "latitude": 39.545,
+   "longitude": -117.06,
+   "altitude": 18,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.JSP.RVW",
+   "apDevice": null,
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-quartz-house",
+   "name": "Quartz-House",
+   "hostname": "Quartz-House",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Quartz-House",
+   "site": {
+    "id": "demo-client-quartz-house",
+    "name": "Quartz-House",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -55
+  },
+  "location": {
+   "latitude": 39.520619,
+   "longitude": -117.039089,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap2-jsp-rvw",
+    "name": "AP2.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-cactus-homestead",
+   "name": "Cactus-Homestead",
+   "hostname": "Cactus-Homestead",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Cactus-Homestead",
+   "site": {
+    "id": "demo-client-cactus-homestead",
+    "name": "Cactus-Homestead",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -68
+  },
+  "location": {
+   "latitude": 39.536801,
+   "longitude": -117.047542,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap2-jsp-rvw",
+    "name": "AP2.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-pinion-house",
+   "name": "Pinion-House",
+   "hostname": "Pinion-House",
+   "model": "LBE-5AC-Gen2",
+   "modelName": "LiteBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Pinion-House",
+   "site": {
+    "id": "demo-client-pinion-house",
+    "name": "Pinion-House",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 23,
+    "id": "1",
+    "name": "LBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -59
+  },
+  "location": {
+   "latitude": 39.538872,
+   "longitude": -117.053182,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap2-jsp-rvw",
+    "name": "AP2.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-aspen-acres",
+   "name": "Aspen-Acres",
+   "hostname": "Aspen-Acres",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Aspen-Acres",
+   "site": {
+    "id": "demo-client-aspen-acres",
+    "name": "Aspen-Acres",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -58
+  },
+  "location": {
+   "latitude": 39.522368,
+   "longitude": -117.050018,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap2-jsp-rvw",
+    "name": "AP2.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-juniper-creek",
+   "name": "Juniper-Creek",
+   "hostname": "Juniper-Creek",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Juniper-Creek",
+   "site": {
+    "id": "demo-client-juniper-creek",
+    "name": "Juniper-Creek",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -58
+  },
+  "location": {
+   "latitude": 39.53026,
+   "longitude": -117.05135,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap2-jsp-rvw",
+    "name": "AP2.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-ap3-jsp-rvw",
+   "name": "AP3.JSP.RVW",
+   "hostname": "AP3.JSP.RVW",
+   "model": "R5AC-PRISM",
+   "modelName": "Rocket 5AC Prism",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "AP3.JSP.RVW",
+   "site": {
+    "id": "demo-site-jasper-butte",
+    "name": "Jasper Butte",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "ap-ptmp",
+   "frequency": 5560,
+   "channelWidth": 40,
+   "transmitPower": 24,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "AM-5G19-120"
+   },
+   "stationsCount": 7,
+   "signal": -66
+  },
+  "location": {
+   "latitude": 39.545,
+   "longitude": -117.06,
+   "altitude": 22,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP3.JSP.RVW",
+   "apDevice": null,
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": "{\"azimuth\": 240}",
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-yucca-acres",
+   "name": "Yucca-Acres",
+   "hostname": "Yucca-Acres",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Yucca-Acres",
+   "site": {
+    "id": "demo-client-yucca-acres",
+    "name": "Yucca-Acres",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5560,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -63
+  },
+  "location": {
+   "latitude": 39.549149,
+   "longitude": -117.100095,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP3.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap3-jsp-rvw",
+    "name": "AP3.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-cactus-ranch",
+   "name": "Cactus-Ranch",
+   "hostname": "Cactus-Ranch",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Cactus-Ranch",
+   "site": {
+    "id": "demo-client-cactus-ranch",
+    "name": "Cactus-Ranch",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5560,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -69
+  },
+  "location": {
+   "latitude": 39.543423,
+   "longitude": -117.075062,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP3.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap3-jsp-rvw",
+    "name": "AP3.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-copper-farm",
+   "name": "Copper-Farm",
+   "hostname": "Copper-Farm",
+   "model": "LBE-5AC-Gen2",
+   "modelName": "LiteBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Copper-Farm",
+   "site": {
+    "id": "demo-client-copper-farm",
+    "name": "Copper-Farm",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5560,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 23,
+    "id": "1",
+    "name": "LBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -67
+  },
+  "location": {
+   "latitude": 39.540943,
+   "longitude": -117.068206,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP3.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap3-jsp-rvw",
+    "name": "AP3.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-juniper-house",
+   "name": "Juniper-House",
+   "hostname": "Juniper-House",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Juniper-House",
+   "site": {
+    "id": "demo-client-juniper-house",
+    "name": "Juniper-House",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5560,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -66
+  },
+  "location": {
+   "latitude": 39.523592,
+   "longitude": -117.077573,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP3.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap3-jsp-rvw",
+    "name": "AP3.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-silver-cabin",
+   "name": "Silver-Cabin",
+   "hostname": "Silver-Cabin",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Silver-Cabin",
+   "site": {
+    "id": "demo-client-silver-cabin",
+    "name": "Silver-Cabin",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5560,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -57
+  },
+  "location": {
+   "latitude": 39.538976,
+   "longitude": -117.102428,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP3.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap3-jsp-rvw",
+    "name": "AP3.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-cedar-cabin",
+   "name": "Cedar-Cabin",
+   "hostname": "Cedar-Cabin",
+   "model": "LBE-5AC-Gen2",
+   "modelName": "LiteBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Cedar-Cabin",
+   "site": {
+    "id": "demo-client-cedar-cabin",
+    "name": "Cedar-Cabin",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5560,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 23,
+    "id": "1",
+    "name": "LBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -64
+  },
+  "location": {
+   "latitude": 39.533465,
+   "longitude": -117.075522,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP3.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap3-jsp-rvw",
+    "name": "AP3.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-juniper-cabin",
+   "name": "Juniper-Cabin",
+   "hostname": "Juniper-Cabin",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Juniper-Cabin",
+   "site": {
+    "id": "demo-client-juniper-cabin",
+    "name": "Juniper-Cabin",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5560,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -58
+  },
+  "location": {
+   "latitude": 39.53879,
+   "longitude": -117.07267,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP3.JSP.RVW",
+   "apDevice": {
+    "id": "demo-ap3-jsp-rvw",
+    "name": "AP3.JSP.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-rby-jsp-rvw",
+   "name": "RBY.JSP.RVW",
+   "hostname": "RBY.JSP.RVW",
+   "model": "AF60-LR",
+   "modelName": "airFiber 60 LR",
+   "type": "airFiber",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "RBY.JSP.RVW",
+   "site": {
+    "id": "demo-site-jasper-butte",
+    "name": "Jasper Butte",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "ap-ptp",
+   "frequency": 62640,
+   "channelWidth": 2160,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 38,
+    "id": "1",
+    "name": "AF60-LR-60G"
+   },
+   "stationsCount": 1,
+   "signal": -67
+  },
+  "location": {
+   "latitude": 39.545,
+   "longitude": -117.06,
+   "altitude": 24,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "RBY.JSP.RVW",
+   "apDevice": null,
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": "{\"azimuth\": 197}",
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-sage-flats",
+   "name": "Sage-Flats",
+   "hostname": "Sage-Flats",
+   "model": "Wave-Nano",
+   "modelName": "Wave Nano",
+   "type": "wave",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Sage-Flats",
+   "site": {
+    "id": "demo-client-sage-flats",
+    "name": "Sage-Flats",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptp",
+   "frequency": 62640,
+   "channelWidth": 2160,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 27,
+    "id": "1",
+    "name": "WAVE-NANO-60G"
+   },
+   "stationsCount": 1,
+   "signal": -66
+  },
+  "location": {
+   "latitude": 39.532796,
+   "longitude": -117.064615,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "RBY.JSP.RVW",
+   "apDevice": {
+    "id": "demo-rby-jsp-rvw",
+    "name": "RBY.JSP.RVW",
+    "type": "airFiber"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-ap1-brl-rvw",
+   "name": "AP1.BRL.RVW",
+   "hostname": "AP1.BRL.RVW",
+   "model": "R5AC-PRISM",
+   "modelName": "Rocket 5AC Prism",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "AP1.BRL.RVW",
+   "site": {
+    "id": "demo-site-beryl-creek",
+    "name": "Beryl Creek",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "ap-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 24,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "AM-5G19-120"
+   },
+   "stationsCount": 6,
+   "signal": -60
+  },
+  "location": {
+   "latitude": 39.505,
+   "longitude": -117.02,
+   "altitude": 30,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.BRL.RVW",
+   "apDevice": null,
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-pinion-acres",
+   "name": "Pinion-Acres",
+   "hostname": "Pinion-Acres",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Pinion-Acres",
+   "site": {
+    "id": "demo-client-pinion-acres",
+    "name": "Pinion-Acres",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -61
+  },
+  "location": {
+   "latitude": 39.514288,
+   "longitude": -116.989959,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.BRL.RVW",
+   "apDevice": {
+    "id": "demo-ap1-brl-rvw",
+    "name": "AP1.BRL.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-marble-house",
+   "name": "Marble-House",
+   "hostname": "Marble-House",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Marble-House",
+   "site": {
+    "id": "demo-client-marble-house",
+    "name": "Marble-House",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -57
+  },
+  "location": {
+   "latitude": 39.50758,
+   "longitude": -116.9819,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.BRL.RVW",
+   "apDevice": {
+    "id": "demo-ap1-brl-rvw",
+    "name": "AP1.BRL.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-silver-homestead",
+   "name": "Silver-Homestead",
+   "hostname": "Silver-Homestead",
+   "model": "LBE-5AC-Gen2",
+   "modelName": "LiteBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Silver-Homestead",
+   "site": {
+    "id": "demo-client-silver-homestead",
+    "name": "Silver-Homestead",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 23,
+    "id": "1",
+    "name": "LBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -62
+  },
+  "location": {
+   "latitude": 39.500858,
+   "longitude": -117.001311,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.BRL.RVW",
+   "apDevice": {
+    "id": "demo-ap1-brl-rvw",
+    "name": "AP1.BRL.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-willow-flats",
+   "name": "Willow-Flats",
+   "hostname": "Willow-Flats",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Willow-Flats",
+   "site": {
+    "id": "demo-client-willow-flats",
+    "name": "Willow-Flats",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -67
+  },
+  "location": {
+   "latitude": 39.492139,
+   "longitude": -116.986705,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.BRL.RVW",
+   "apDevice": {
+    "id": "demo-ap1-brl-rvw",
+    "name": "AP1.BRL.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-sage-cabin",
+   "name": "Sage-Cabin",
+   "hostname": "Sage-Cabin",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Sage-Cabin",
+   "site": {
+    "id": "demo-client-sage-cabin",
+    "name": "Sage-Cabin",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -65
+  },
+  "location": {
+   "latitude": 39.507241,
+   "longitude": -117.001651,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.BRL.RVW",
+   "apDevice": {
+    "id": "demo-ap1-brl-rvw",
+    "name": "AP1.BRL.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-yucca-ranch",
+   "name": "Yucca-Ranch",
+   "hostname": "Yucca-Ranch",
+   "model": "LBE-5AC-Gen2",
+   "modelName": "LiteBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Yucca-Ranch",
+   "site": {
+    "id": "demo-client-yucca-ranch",
+    "name": "Yucca-Ranch",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 23,
+    "id": "1",
+    "name": "LBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -62
+  },
+  "location": {
+   "latitude": 39.50243,
+   "longitude": -117.007218,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.BRL.RVW",
+   "apDevice": {
+    "id": "demo-ap1-brl-rvw",
+    "name": "AP1.BRL.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-ap2-brl-rvw",
+   "name": "AP2.BRL.RVW",
+   "hostname": "AP2.BRL.RVW",
+   "model": "LAP-120",
+   "modelName": "LiteAP AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "AP2.BRL.RVW",
+   "site": {
+    "id": "demo-site-beryl-creek",
+    "name": "Beryl Creek",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "ap-ptmp",
+   "frequency": 5680,
+   "channelWidth": 40,
+   "transmitPower": 24,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 16,
+    "id": "1",
+    "name": "16"
+   },
+   "stationsCount": 5,
+   "signal": -56
+  },
+  "location": {
+   "latitude": 39.505,
+   "longitude": -117.02,
+   "altitude": 30,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.BRL.RVW",
+   "apDevice": null,
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": "{\"azimuth\": 280}",
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-cactus-acres",
+   "name": "Cactus-Acres",
+   "hostname": "Cactus-Acres",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Cactus-Acres",
+   "site": {
+    "id": "demo-client-cactus-acres",
+    "name": "Cactus-Acres",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5680,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -67
+  },
+  "location": {
+   "latitude": 39.503426,
+   "longitude": -117.028174,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.BRL.RVW",
+   "apDevice": {
+    "id": "demo-ap2-brl-rvw",
+    "name": "AP2.BRL.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-sage-farm",
+   "name": "Sage-Farm",
+   "hostname": "Sage-Farm",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Sage-Farm",
+   "site": {
+    "id": "demo-client-sage-farm",
+    "name": "Sage-Farm",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5680,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -61
+  },
+  "location": {
+   "latitude": 39.518504,
+   "longitude": -117.047009,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.BRL.RVW",
+   "apDevice": {
+    "id": "demo-ap2-brl-rvw",
+    "name": "AP2.BRL.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-silver-acres",
+   "name": "Silver-Acres",
+   "hostname": "Silver-Acres",
+   "model": "LBE-5AC-Gen2",
+   "modelName": "LiteBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Silver-Acres",
+   "site": {
+    "id": "demo-client-silver-acres",
+    "name": "Silver-Acres",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5680,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 23,
+    "id": "1",
+    "name": "LBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -61
+  },
+  "location": {
+   "latitude": 39.517478,
+   "longitude": -117.052578,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.BRL.RVW",
+   "apDevice": {
+    "id": "demo-ap2-brl-rvw",
+    "name": "AP2.BRL.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-marble-flats",
+   "name": "Marble-Flats",
+   "hostname": "Marble-Flats",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Marble-Flats",
+   "site": {
+    "id": "demo-client-marble-flats",
+    "name": "Marble-Flats",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5680,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -67
+  },
+  "location": {
+   "latitude": 39.507586,
+   "longitude": -117.048513,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.BRL.RVW",
+   "apDevice": {
+    "id": "demo-ap2-brl-rvw",
+    "name": "AP2.BRL.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-willow-house",
+   "name": "Willow-House",
+   "hostname": "Willow-House",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Willow-House",
+   "site": {
+    "id": "demo-client-willow-house",
+    "name": "Willow-House",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5680,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -59
+  },
+  "location": {
+   "latitude": 39.501939,
+   "longitude": -117.03164,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.BRL.RVW",
+   "apDevice": {
+    "id": "demo-ap2-brl-rvw",
+    "name": "AP2.BRL.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-ap3-brl-rvw",
+   "name": "AP3.BRL.RVW",
+   "hostname": "AP3.BRL.RVW",
+   "model": "Wave-AP-Micro",
+   "modelName": "Wave AP Micro",
+   "type": "wave",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "AP3.BRL.RVW",
+   "site": {
+    "id": "demo-site-beryl-creek",
+    "name": "Beryl Creek",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "ap-ptmp",
+   "frequency": 64800,
+   "channelWidth": 2160,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 20,
+    "id": "1",
+    "name": "WAVE-AP-MICRO-60G"
+   },
+   "stationsCount": 3,
+   "signal": -62
+  },
+  "location": {
+   "latitude": 39.505,
+   "longitude": -117.02,
+   "altitude": 28,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP3.BRL.RVW",
+   "apDevice": null,
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": "{\"azimuth\": 60}",
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-granite-house",
+   "name": "Granite-House",
+   "hostname": "Granite-House",
+   "model": "Wave-Nano",
+   "modelName": "Wave Nano",
+   "type": "wave",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Granite-House",
+   "site": {
+    "id": "demo-client-granite-house",
+    "name": "Granite-House",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 64800,
+   "channelWidth": 2160,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 27,
+    "id": "1",
+    "name": "WAVE-NANO-60G"
+   },
+   "stationsCount": 1,
+   "signal": -68
+  },
+  "location": {
+   "latitude": 39.508598,
+   "longitude": -117.004281,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP3.BRL.RVW",
+   "apDevice": {
+    "id": "demo-ap3-brl-rvw",
+    "name": "AP3.BRL.RVW",
+    "type": "wave"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-silver-creek",
+   "name": "Silver-Creek",
+   "hostname": "Silver-Creek",
+   "model": "Wave-Nano",
+   "modelName": "Wave Nano",
+   "type": "wave",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Silver-Creek",
+   "site": {
+    "id": "demo-client-silver-creek",
+    "name": "Silver-Creek",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 64800,
+   "channelWidth": 2160,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 27,
+    "id": "1",
+    "name": "WAVE-NANO-60G"
+   },
+   "stationsCount": 1,
+   "signal": -66
+  },
+  "location": {
+   "latitude": 39.511963,
+   "longitude": -117.000447,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP3.BRL.RVW",
+   "apDevice": {
+    "id": "demo-ap3-brl-rvw",
+    "name": "AP3.BRL.RVW",
+    "type": "wave"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-copper-flats",
+   "name": "Copper-Flats",
+   "hostname": "Copper-Flats",
+   "model": "Wave-Nano",
+   "modelName": "Wave Nano",
+   "type": "wave",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Copper-Flats",
+   "site": {
+    "id": "demo-client-copper-flats",
+    "name": "Copper-Flats",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 64800,
+   "channelWidth": 2160,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 27,
+    "id": "1",
+    "name": "WAVE-NANO-60G"
+   },
+   "stationsCount": 1,
+   "signal": -57
+  },
+  "location": {
+   "latitude": 39.50953,
+   "longitude": -117.003156,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP3.BRL.RVW",
+   "apDevice": {
+    "id": "demo-ap3-brl-rvw",
+    "name": "AP3.BRL.RVW",
+    "type": "wave"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-ap1-rby-rvw",
+   "name": "AP1.RBY.RVW",
+   "hostname": "AP1.RBY.RVW",
+   "model": "LTU-Rocket",
+   "modelName": "LTU Rocket",
+   "type": "airFiber",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "AP1.RBY.RVW",
+   "site": {
+    "id": "demo-site-ruby-peak",
+    "name": "Ruby Peak",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "ap-ptmp",
+   "frequency": 5530,
+   "channelWidth": 80,
+   "transmitPower": 24,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "AM-5G19-120"
+   },
+   "stationsCount": 8,
+   "signal": -56
+  },
+  "location": {
+   "latitude": 39.47,
+   "longitude": -117.09,
+   "altitude": 15,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.RBY.RVW",
+   "apDevice": null,
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": "{\"azimuth\": 45}",
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-yucca-farm",
+   "name": "Yucca-Farm",
+   "hostname": "Yucca-Farm",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airFiber",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Yucca-Farm",
+   "site": {
+    "id": "demo-client-yucca-farm",
+    "name": "Yucca-Farm",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5530,
+   "channelWidth": 80,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -59
+  },
+  "location": {
+   "latitude": 39.479544,
+   "longitude": -117.075399,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.RBY.RVW",
+   "apDevice": {
+    "id": "demo-ap1-rby-rvw",
+    "name": "AP1.RBY.RVW",
+    "type": "airFiber"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-marble-homestead",
+   "name": "Marble-Homestead",
+   "hostname": "Marble-Homestead",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airFiber",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Marble-Homestead",
+   "site": {
+    "id": "demo-client-marble-homestead",
+    "name": "Marble-Homestead",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5530,
+   "channelWidth": 80,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -68
+  },
+  "location": {
+   "latitude": 39.488314,
+   "longitude": -117.08689,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.RBY.RVW",
+   "apDevice": {
+    "id": "demo-ap1-rby-rvw",
+    "name": "AP1.RBY.RVW",
+    "type": "airFiber"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-silver-farm",
+   "name": "Silver-Farm",
+   "hostname": "Silver-Farm",
+   "model": "LBE-5AC-Gen2",
+   "modelName": "LiteBeam 5AC",
+   "type": "airFiber",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Silver-Farm",
+   "site": {
+    "id": "demo-client-silver-farm",
+    "name": "Silver-Farm",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5530,
+   "channelWidth": 80,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 23,
+    "id": "1",
+    "name": "LBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -67
+  },
+  "location": {
+   "latitude": 39.486377,
+   "longitude": -117.081354,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.RBY.RVW",
+   "apDevice": {
+    "id": "demo-ap1-rby-rvw",
+    "name": "AP1.RBY.RVW",
+    "type": "airFiber"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-dusty-flats",
+   "name": "Dusty-Flats",
+   "hostname": "Dusty-Flats",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airFiber",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Dusty-Flats",
+   "site": {
+    "id": "demo-client-dusty-flats",
+    "name": "Dusty-Flats",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5530,
+   "channelWidth": 80,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -63
+  },
+  "location": {
+   "latitude": 39.473688,
+   "longitude": -117.074098,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.RBY.RVW",
+   "apDevice": {
+    "id": "demo-ap1-rby-rvw",
+    "name": "AP1.RBY.RVW",
+    "type": "airFiber"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-copper-ranch",
+   "name": "Copper-Ranch",
+   "hostname": "Copper-Ranch",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airFiber",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Copper-Ranch",
+   "site": {
+    "id": "demo-client-copper-ranch",
+    "name": "Copper-Ranch",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5530,
+   "channelWidth": 80,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -58
+  },
+  "location": {
+   "latitude": 39.483939,
+   "longitude": -117.086924,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.RBY.RVW",
+   "apDevice": {
+    "id": "demo-ap1-rby-rvw",
+    "name": "AP1.RBY.RVW",
+    "type": "airFiber"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-dusty-homestead",
+   "name": "Dusty-Homestead",
+   "hostname": "Dusty-Homestead",
+   "model": "LBE-5AC-Gen2",
+   "modelName": "LiteBeam 5AC",
+   "type": "airFiber",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Dusty-Homestead",
+   "site": {
+    "id": "demo-client-dusty-homestead",
+    "name": "Dusty-Homestead",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5530,
+   "channelWidth": 80,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 23,
+    "id": "1",
+    "name": "LBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -69
+  },
+  "location": {
+   "latitude": 39.491751,
+   "longitude": -117.074704,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.RBY.RVW",
+   "apDevice": {
+    "id": "demo-ap1-rby-rvw",
+    "name": "AP1.RBY.RVW",
+    "type": "airFiber"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-copper-homestead",
+   "name": "Copper-Homestead",
+   "hostname": "Copper-Homestead",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airFiber",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Copper-Homestead",
+   "site": {
+    "id": "demo-client-copper-homestead",
+    "name": "Copper-Homestead",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5530,
+   "channelWidth": 80,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -58
+  },
+  "location": {
+   "latitude": 39.488255,
+   "longitude": -117.062239,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.RBY.RVW",
+   "apDevice": {
+    "id": "demo-ap1-rby-rvw",
+    "name": "AP1.RBY.RVW",
+    "type": "airFiber"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-yucca-house",
+   "name": "Yucca-House",
+   "hostname": "Yucca-House",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airFiber",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Yucca-House",
+   "site": {
+    "id": "demo-client-yucca-house",
+    "name": "Yucca-House",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5530,
+   "channelWidth": 80,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -61
+  },
+  "location": {
+   "latitude": 39.4793,
+   "longitude": -117.070605,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.RBY.RVW",
+   "apDevice": {
+    "id": "demo-ap1-rby-rvw",
+    "name": "AP1.RBY.RVW",
+    "type": "airFiber"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-ap2-rby-rvw",
+   "name": "AP2.RBY.RVW",
+   "hostname": "AP2.RBY.RVW",
+   "model": "LAP-120",
+   "modelName": "LiteAP AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "AP2.RBY.RVW",
+   "site": {
+    "id": "demo-site-ruby-peak",
+    "name": "Ruby Peak",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "ap-ptmp",
+   "frequency": 5805,
+   "channelWidth": 20,
+   "transmitPower": 24,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 16,
+    "id": "1",
+    "name": "16"
+   },
+   "stationsCount": 4,
+   "signal": -59
+  },
+  "location": {
+   "latitude": 39.47,
+   "longitude": -117.09,
+   "altitude": 15,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.RBY.RVW",
+   "apDevice": null,
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-pinion-homestead",
+   "name": "Pinion-Homestead",
+   "hostname": "Pinion-Homestead",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Pinion-Homestead",
+   "site": {
+    "id": "demo-client-pinion-homestead",
+    "name": "Pinion-Homestead",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5805,
+   "channelWidth": 20,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -55
+  },
+  "location": {
+   "latitude": 39.460085,
+   "longitude": -117.096021,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.RBY.RVW",
+   "apDevice": {
+    "id": "demo-ap2-rby-rvw",
+    "name": "AP2.RBY.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-quartz-ranch",
+   "name": "Quartz-Ranch",
+   "hostname": "Quartz-Ranch",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Quartz-Ranch",
+   "site": {
+    "id": "demo-client-quartz-ranch",
+    "name": "Quartz-Ranch",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5805,
+   "channelWidth": 20,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -58
+  },
+  "location": {
+   "latitude": 39.463078,
+   "longitude": -117.082949,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.RBY.RVW",
+   "apDevice": {
+    "id": "demo-ap2-rby-rvw",
+    "name": "AP2.RBY.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-aspen-ranch",
+   "name": "Aspen-Ranch",
+   "hostname": "Aspen-Ranch",
+   "model": "LBE-5AC-Gen2",
+   "modelName": "LiteBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Aspen-Ranch",
+   "site": {
+    "id": "demo-client-aspen-ranch",
+    "name": "Aspen-Ranch",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5805,
+   "channelWidth": 20,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 23,
+    "id": "1",
+    "name": "LBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -62
+  },
+  "location": {
+   "latitude": 39.451744,
+   "longitude": -117.097585,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.RBY.RVW",
+   "apDevice": {
+    "id": "demo-ap2-rby-rvw",
+    "name": "AP2.RBY.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-juniper-flats",
+   "name": "Juniper-Flats",
+   "hostname": "Juniper-Flats",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Juniper-Flats",
+   "site": {
+    "id": "demo-client-juniper-flats",
+    "name": "Juniper-Flats",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5805,
+   "channelWidth": 20,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -57
+  },
+  "location": {
+   "latitude": 39.45196,
+   "longitude": -117.078046,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.RBY.RVW",
+   "apDevice": {
+    "id": "demo-ap2-rby-rvw",
+    "name": "AP2.RBY.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-jsp-rby-rvw",
+   "name": "JSP.RBY.RVW",
+   "hostname": "JSP.RBY.RVW",
+   "model": "AF60-LR",
+   "modelName": "airFiber 60 LR",
+   "type": "airFiber",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "JSP.RBY.RVW",
+   "site": {
+    "id": "demo-site-ruby-peak",
+    "name": "Ruby Peak",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "ap-ptp",
+   "frequency": 62640,
+   "channelWidth": 2160,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 38,
+    "id": "1",
+    "name": "AF60-LR-60G"
+   },
+   "stationsCount": 1,
+   "signal": -59
+  },
+  "location": {
+   "latitude": 39.47,
+   "longitude": -117.09,
+   "altitude": 20,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "JSP.RBY.RVW",
+   "apDevice": null,
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": "{\"azimuth\": 17}",
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-sage-creek",
+   "name": "Sage-Creek",
+   "hostname": "Sage-Creek",
+   "model": "Wave-Nano",
+   "modelName": "Wave Nano",
+   "type": "wave",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Sage-Creek",
+   "site": {
+    "id": "demo-client-sage-creek",
+    "name": "Sage-Creek",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptp",
+   "frequency": 62640,
+   "channelWidth": 2160,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 27,
+    "id": "1",
+    "name": "WAVE-NANO-60G"
+   },
+   "stationsCount": 1,
+   "signal": -61
+  },
+  "location": {
+   "latitude": 39.485057,
+   "longitude": -117.084293,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "JSP.RBY.RVW",
+   "apDevice": {
+    "id": "demo-jsp-rby-rvw",
+    "name": "JSP.RBY.RVW",
+    "type": "airFiber"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-ap1-opl-rvw",
+   "name": "AP1.OPL.RVW",
+   "hostname": "AP1.OPL.RVW",
+   "model": "PS-5AC",
+   "modelName": "PrismStation 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "AP1.OPL.RVW",
+   "site": {
+    "id": "demo-site-opal-flats",
+    "name": "Opal Flats",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "ap-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 24,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "Horn-5-60"
+   },
+   "stationsCount": 5,
+   "signal": -61
+  },
+  "location": {
+   "latitude": 39.49,
+   "longitude": -116.99,
+   "altitude": 35,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.OPL.RVW",
+   "apDevice": null,
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": "{\"azimuth\": 310}",
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-dusty-acres",
+   "name": "Dusty-Acres",
+   "hostname": "Dusty-Acres",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Dusty-Acres",
+   "site": {
+    "id": "demo-client-dusty-acres",
+    "name": "Dusty-Acres",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -69
+  },
+  "location": {
+   "latitude": 39.499869,
+   "longitude": -117.007806,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.OPL.RVW",
+   "apDevice": {
+    "id": "demo-ap1-opl-rvw",
+    "name": "AP1.OPL.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-aspen-farm",
+   "name": "Aspen-Farm",
+   "hostname": "Aspen-Farm",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Aspen-Farm",
+   "site": {
+    "id": "demo-client-aspen-farm",
+    "name": "Aspen-Farm",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -65
+  },
+  "location": {
+   "latitude": 39.49975,
+   "longitude": -117.01823,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.OPL.RVW",
+   "apDevice": {
+    "id": "demo-ap1-opl-rvw",
+    "name": "AP1.OPL.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-cedar-farm",
+   "name": "Cedar-Farm",
+   "hostname": "Cedar-Farm",
+   "model": "LBE-5AC-Gen2",
+   "modelName": "LiteBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Cedar-Farm",
+   "site": {
+    "id": "demo-client-cedar-farm",
+    "name": "Cedar-Farm",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 23,
+    "id": "1",
+    "name": "LBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -56
+  },
+  "location": {
+   "latitude": 39.494229,
+   "longitude": -116.99991,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.OPL.RVW",
+   "apDevice": {
+    "id": "demo-ap1-opl-rvw",
+    "name": "AP1.OPL.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-cedar-acres",
+   "name": "Cedar-Acres",
+   "hostname": "Cedar-Acres",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Cedar-Acres",
+   "site": {
+    "id": "demo-client-cedar-acres",
+    "name": "Cedar-Acres",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -57
+  },
+  "location": {
+   "latitude": 39.495423,
+   "longitude": -117.032328,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.OPL.RVW",
+   "apDevice": {
+    "id": "demo-ap1-opl-rvw",
+    "name": "AP1.OPL.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-granite-flats",
+   "name": "Granite-Flats",
+   "hostname": "Granite-Flats",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Granite-Flats",
+   "site": {
+    "id": "demo-client-granite-flats",
+    "name": "Granite-Flats",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5745,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -62
+  },
+  "location": {
+   "latitude": 39.514633,
+   "longitude": -116.999954,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.OPL.RVW",
+   "apDevice": {
+    "id": "demo-ap1-opl-rvw",
+    "name": "AP1.OPL.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-ap2-opl-rvw",
+   "name": "AP2.OPL.RVW",
+   "hostname": "AP2.OPL.RVW",
+   "model": "Wave-AP-Micro",
+   "modelName": "Wave AP Micro",
+   "type": "wave",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "AP2.OPL.RVW",
+   "site": {
+    "id": "demo-site-opal-flats",
+    "name": "Opal Flats",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "ap-ptmp",
+   "frequency": 64800,
+   "channelWidth": 2160,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 20,
+    "id": "1",
+    "name": "WAVE-AP-MICRO-60G"
+   },
+   "stationsCount": 2,
+   "signal": -70
+  },
+  "location": {
+   "latitude": 39.49,
+   "longitude": -116.99,
+   "altitude": 33,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.OPL.RVW",
+   "apDevice": null,
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": "{\"azimuth\": 250}",
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-cactus-creek",
+   "name": "Cactus-Creek",
+   "hostname": "Cactus-Creek",
+   "model": "Wave-Nano",
+   "modelName": "Wave Nano",
+   "type": "wave",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Cactus-Creek",
+   "site": {
+    "id": "demo-client-cactus-creek",
+    "name": "Cactus-Creek",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 64800,
+   "channelWidth": 2160,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 27,
+    "id": "1",
+    "name": "WAVE-NANO-60G"
+   },
+   "stationsCount": 1,
+   "signal": -61
+  },
+  "location": {
+   "latitude": 39.47788,
+   "longitude": -117.009576,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.OPL.RVW",
+   "apDevice": {
+    "id": "demo-ap2-opl-rvw",
+    "name": "AP2.OPL.RVW",
+    "type": "wave"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-juniper-farm",
+   "name": "Juniper-Farm",
+   "hostname": "Juniper-Farm",
+   "model": "Wave-Nano",
+   "modelName": "Wave Nano",
+   "type": "wave",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Juniper-Farm",
+   "site": {
+    "id": "demo-client-juniper-farm",
+    "name": "Juniper-Farm",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 64800,
+   "channelWidth": 2160,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 27,
+    "id": "1",
+    "name": "WAVE-NANO-60G"
+   },
+   "stationsCount": 1,
+   "signal": -68
+  },
+  "location": {
+   "latitude": 39.490639,
+   "longitude": -117.010672,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.OPL.RVW",
+   "apDevice": {
+    "id": "demo-ap2-opl-rvw",
+    "name": "AP2.OPL.RVW",
+    "type": "wave"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-ap1-grt-rvw",
+   "name": "AP1.GRT.RVW",
+   "hostname": "AP1.GRT.RVW",
+   "model": "LAP-GPS",
+   "modelName": "LiteAP GPS",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "AP1.GRT.RVW",
+   "site": {
+    "id": "demo-site-garnet-ridge",
+    "name": "Garnet Ridge",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "ap-ptmp",
+   "frequency": 5300,
+   "channelWidth": 40,
+   "transmitPower": 24,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 17,
+    "id": "1",
+    "name": "17"
+   },
+   "stationsCount": 6,
+   "signal": -66
+  },
+  "location": {
+   "latitude": 39.525,
+   "longitude": -116.96,
+   "altitude": 12,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.GRT.RVW",
+   "apDevice": null,
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-dusty-creek",
+   "name": "Dusty-Creek",
+   "hostname": "Dusty-Creek",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Dusty-Creek",
+   "site": {
+    "id": "demo-client-dusty-creek",
+    "name": "Dusty-Creek",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5300,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -69
+  },
+  "location": {
+   "latitude": 39.512515,
+   "longitude": -116.967875,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.GRT.RVW",
+   "apDevice": {
+    "id": "demo-ap1-grt-rvw",
+    "name": "AP1.GRT.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-cedar-creek",
+   "name": "Cedar-Creek",
+   "hostname": "Cedar-Creek",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Cedar-Creek",
+   "site": {
+    "id": "demo-client-cedar-creek",
+    "name": "Cedar-Creek",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5300,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -65
+  },
+  "location": {
+   "latitude": 39.493566,
+   "longitude": -116.958372,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.GRT.RVW",
+   "apDevice": {
+    "id": "demo-ap1-grt-rvw",
+    "name": "AP1.GRT.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-cactus-farm",
+   "name": "Cactus-Farm",
+   "hostname": "Cactus-Farm",
+   "model": "LBE-5AC-Gen2",
+   "modelName": "LiteBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Cactus-Farm",
+   "site": {
+    "id": "demo-client-cactus-farm",
+    "name": "Cactus-Farm",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5300,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 23,
+    "id": "1",
+    "name": "LBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -62
+  },
+  "location": {
+   "latitude": 39.514314,
+   "longitude": -116.966895,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.GRT.RVW",
+   "apDevice": {
+    "id": "demo-ap1-grt-rvw",
+    "name": "AP1.GRT.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-willow-creek",
+   "name": "Willow-Creek",
+   "hostname": "Willow-Creek",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Willow-Creek",
+   "site": {
+    "id": "demo-client-willow-creek",
+    "name": "Willow-Creek",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5300,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -60
+  },
+  "location": {
+   "latitude": 39.503269,
+   "longitude": -116.967271,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.GRT.RVW",
+   "apDevice": {
+    "id": "demo-ap1-grt-rvw",
+    "name": "AP1.GRT.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-quartz-farm",
+   "name": "Quartz-Farm",
+   "hostname": "Quartz-Farm",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Quartz-Farm",
+   "site": {
+    "id": "demo-client-quartz-farm",
+    "name": "Quartz-Farm",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5300,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -56
+  },
+  "location": {
+   "latitude": 39.494902,
+   "longitude": -116.962824,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.GRT.RVW",
+   "apDevice": {
+    "id": "demo-ap1-grt-rvw",
+    "name": "AP1.GRT.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-marble-ranch",
+   "name": "Marble-Ranch",
+   "hostname": "Marble-Ranch",
+   "model": "LBE-5AC-Gen2",
+   "modelName": "LiteBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Marble-Ranch",
+   "site": {
+    "id": "demo-client-marble-ranch",
+    "name": "Marble-Ranch",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5300,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 23,
+    "id": "1",
+    "name": "LBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -57
+  },
+  "location": {
+   "latitude": 39.508299,
+   "longitude": -116.986425,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP1.GRT.RVW",
+   "apDevice": {
+    "id": "demo-ap1-grt-rvw",
+    "name": "AP1.GRT.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-ap2-grt-rvw",
+   "name": "AP2.GRT.RVW",
+   "hostname": "AP2.GRT.RVW",
+   "model": "IS-5AC",
+   "modelName": "ISO Station 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "AP2.GRT.RVW",
+   "site": {
+    "id": "demo-site-garnet-ridge",
+    "name": "Garnet Ridge",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "ap-ptmp",
+   "frequency": 5180,
+   "channelWidth": 40,
+   "transmitPower": 24,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "Horn-5-45"
+   },
+   "stationsCount": 3,
+   "signal": -62
+  },
+  "location": {
+   "latitude": 39.525,
+   "longitude": -116.96,
+   "altitude": 12,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.GRT.RVW",
+   "apDevice": null,
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": "{\"azimuth\": 350}",
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-quartz-flats",
+   "name": "Quartz-Flats",
+   "hostname": "Quartz-Flats",
+   "model": "NBE-5AC-Gen2",
+   "modelName": "NanoBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Quartz-Flats",
+   "site": {
+    "id": "demo-client-quartz-flats",
+    "name": "Quartz-Flats",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5180,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 19,
+    "id": "1",
+    "name": "NBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -61
+  },
+  "location": {
+   "latitude": 39.547926,
+   "longitude": -116.968208,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.GRT.RVW",
+   "apDevice": {
+    "id": "demo-ap2-grt-rvw",
+    "name": "AP2.GRT.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-yucca-creek",
+   "name": "Yucca-Creek",
+   "hostname": "Yucca-Creek",
+   "model": "Loco5AC",
+   "modelName": "NanoStation 5AC loco",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Yucca-Creek",
+   "site": {
+    "id": "demo-client-yucca-creek",
+    "name": "Yucca-Creek",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5180,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 13,
+    "id": "1",
+    "name": "NANO-G2"
+   },
+   "stationsCount": 1,
+   "signal": -56
+  },
+  "location": {
+   "latitude": 39.549372,
+   "longitude": -116.961807,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.GRT.RVW",
+   "apDevice": {
+    "id": "demo-ap2-grt-rvw",
+    "name": "AP2.GRT.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ },
+ {
+  "identification": {
+   "id": "demo-sta-willow-cabin",
+   "name": "Willow-Cabin",
+   "hostname": "Willow-Cabin",
+   "model": "LBE-5AC-Gen2",
+   "modelName": "LiteBeam 5AC",
+   "type": "airMax",
+   "category": "wireless",
+   "vendor": "Ubiquiti",
+   "authorized": true,
+   "displayName": "Willow-Cabin",
+   "site": {
+    "id": "demo-client-willow-cabin",
+    "name": "Willow-Cabin",
+    "type": "site",
+    "status": "active"
+   }
+  },
+  "overview": {
+   "wirelessMode": "sta-ptmp",
+   "frequency": 5180,
+   "channelWidth": 40,
+   "transmitPower": 20,
+   "status": "active",
+   "antenna": {
+    "builtIn": true,
+    "gain": 23,
+    "id": "1",
+    "name": "LBE-5AC-G2"
+   },
+   "stationsCount": 1,
+   "signal": -64
+  },
+  "location": {
+   "latitude": 39.538029,
+   "longitude": -116.975891,
+   "altitude": 6,
+   "elevation": null,
+   "heading": null,
+   "magneticHeading": null,
+   "roll": null,
+   "tilt": null
+  },
+  "attributes": {
+   "ssid": "AP2.GRT.RVW",
+   "apDevice": {
+    "id": "demo-ap2-grt-rvw",
+    "name": "AP2.GRT.RVW",
+    "type": "airMax"
+   },
+   "country": "United States",
+   "countryCode": 840
+  },
+  "meta": {
+   "note": null,
+   "alias": null,
+   "maintenance": false
+  },
+  "features": {},
+  "firmware": {},
+  "mode": "bridge"
+ }
+]

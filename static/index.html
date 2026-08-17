@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpectMap — WISP Frequency Coordination</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="/static/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <header id="brand">
+      <div class="logo">📡</div>
+      <div>
+        <h1>SpectMap</h1>
+        <p id="subtitle">loading…</p>
+      </div>
+      <div id="header-actions">
+        <button id="plan-btn" title="Suggest a conflict-free channel plan">Plan</button>
+        <button id="export-btn" title="Download channel plan as CSV">CSV</button>
+        <button id="auto-btn" title="Auto-refresh every 60 s">⏱</button>
+        <button id="refresh-btn" title="Refresh data from source">⟳</button>
+        <button id="heat-btn" title="Website address-lookup demand (build-out heat map)">🔥</button>
+      </div>
+    </header>
+
+    <div id="stats-row">
+      <div class="stat"><span id="stat-aps">–</span><label>APs</label></div>
+      <div class="stat"><span id="stat-high">–</span><label>High conflicts</label></div>
+      <div class="stat"><span id="stat-med">–</span><label>Medium</label></div>
+      <div class="stat"><span id="stat-low">–</span><label>Low</label></div>
+    </div>
+
+    <div id="band-chips"></div>
+
+    <input id="search" type="search" placeholder="Search APs, sites, channels…" autocomplete="off">
+
+    <nav id="tabs">
+      <button class="tab active" data-tab="aps">Access Points</button>
+      <button class="tab" data-tab="conflicts">Conflicts <span id="conflict-badge"></span></button>
+    </nav>
+
+    <div id="ap-list" class="tab-panel active"></div>
+    <div id="conflict-list" class="tab-panel"></div>
+  </aside>
+
+  <main id="map-wrap">
+    <div id="map"></div>
+    <div id="spectrum-drawer" class="collapsed">
+      <div id="spectrum-handle">
+        <span class="drawer-title">▲ Spectrum Occupancy</span>
+        <div id="spectrum-band-tabs">
+          <button data-band="5" class="active">5 GHz</button>
+          <button data-band="60">60 GHz</button>
+          <button data-band="2.4">2.4 GHz</button>
+        </div>
+      </div>
+      <div id="spectrum-chart"></div>
+    </div>
+    <div id="whatif-banner" hidden>
+      <span>🧪 What-if mode — <b id="whatif-count">0</b> hypothetical change(s), nothing written to UISP</span>
+      <button id="whatif-reset">Reset</button>
+    </div>
+    <div id="toast"></div>
+  </main>
+</div>
+
+<div id="modal-overlay" hidden>
+  <div id="modal">
+    <header><h2 id="modal-title"></h2><button id="modal-close">✕</button></header>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/static/js/app.js"></script>
+</body>
+</html>

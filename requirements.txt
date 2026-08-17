@@ -1,0 +1,14 @@
+# Core
+flask>=2.3
+requests>=2.31
+PyYAML>=6.0
+numpy>=1.24
+
+# Terrain / viewshed (optional at runtime, required to install viewshed support)
+rasterio>=1.3
+pillow>=10.0
+# Coverage polygon simplification (optional: /api/coverage.geojson simplify_m)
+shapely>=2.0
+
+# Development
+pytest>=7.4

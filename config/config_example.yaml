@@ -1,0 +1,61 @@
+# SpectMap configuration
+# Copy to config/config.yaml (gitignored) and edit. Every key is optional —
+# the app falls back to the defaults shown here.
+
+uisp:
+  # Your UISP/UNMS instance. Both forms work:
+  #   https://uisp.example.com
+  #   https://uisp.example.com/nms/api
+  # Prefer environment variables for secrets: UISP_URL and UISP_API_KEY
+  # always override these values.
+  url: ""
+  api_key: ""
+  verify_ssl: true
+  cache_ttl: 300          # seconds before device data is re-fetched
+
+data:
+  # auto  — use UISP when credentials are set, otherwise the snapshot file
+  # uisp  — always pull live from the UISP API
+  # file  — always read the snapshot (great for demos and offline work)
+  source: auto
+  snapshot_file: data/devices.json
+  cache_dir: data/cache   # viewshed tiles are cached here
+
+map:
+  # Leave null to auto-fit the map to your network.
+  center_lat: null
+  center_lon: null
+  zoom: null
+
+terrain:
+  # auto — enable viewsheds if the DEM file exists; true/false to force.
+  enabled: auto
+  # A GeoTIFF DEM covering your service area (e.g. merged SRTM 1-arcsecond
+  # tiles from https://earthexplorer.usgs.gov, merged with gdal_merge.py).
+  dem_file: maps/merged/merged.tif
+  receiver_height_m: 6.0        # assumed CPE height for viewshed analysis
+  max_viewshed_range_m: 15000
+
+defaults:
+  antenna_height_m: 10.0  # used when UISP altitude data is missing/implausible
+  min_height_m: 2.0
+  max_height_m: 120.0
+
+server:
+  host: 127.0.0.1
+  port: 8000
+  debug: false
+  # Shared-secret for GET /api/serviceable, sent as the X-Api-Token header.
+  # Env var SPECTMAP_TOKEN overrides. Leave empty to restrict the endpoint to
+  # loopback callers only (dev mode).
+  api_token: ""
+
+serviceability:
+  # Global request ceiling for /api/serviceable (per-client limits belong to
+  # the calling service; this is a runaway backstop).
+  max_rpm: 120
+  # Coordinates are rounded to this many decimals (~10 m at 4) before
+  # computing and caching, so the endpoint can't be probed for sub-parcel
+  # detail and nearby queries share cache entries.
+  snap_decimals: 4
+  max_range_m: 15000
